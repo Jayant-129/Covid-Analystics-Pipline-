@@ -1,0 +1,188 @@
+Country/Region,Confirmed,Severity
+Antigua and Barbuda,86,Low
+Bhutan,99,Low
+Bosnia and Herzegovina,10498,Medium
+Bulgaria,10621,Medium
+Cambodia,226,Low
+China,86783,Medium
+Croatia,4881,Low
+Czechia,15516,Medium
+El Salvador,15035,Medium
+Equatorial Guinea,3071,Low
+Gambia,326,Low
+Germany,207112,High
+Ireland,25892,Medium
+Jordan,1176,Low
+Kuwait,64379,Medium
+Malaysia,8904,Low
+Mauritania,6208,Low
+Niger,1132,Low
+Nigeria,41180,Medium
+North Macedonia,10213,Medium
+Pakistan,274289,High
+Rwanda,1879,Low
+Saint Vincent and the Grenadines,52,Low
+South Africa,452529,High
+Suriname,1483,Low
+United Kingdom,301708,High
+Venezuela,15988,Medium
+Zambia,4552,Low
+Argentina,167416,High
+Brazil,2442375,Critical
+Burma,350,Low
+Cameroon,17110,Medium
+Canada,116458,High
+Chile,347923,High
+Denmark,13761,Medium
+Dominica,18,Low
+Ethiopia,14547,Medium
+Fiji,27,Low
+Indonesia,100303,High
+Iran,293606,High
+Japan,31142,Medium
+Namibia,1843,Low
+Netherlands,53413,Medium
+Panama,61442,Medium
+Philippines,82040,Medium
+Poland,43402,Medium
+Sao Tome and Principe,865,Low
+Sweden,79395,Medium
+Thailand,3297,Low
+Ukraine,67096,Medium
+Zimbabwe,2704,Low
+Andorra,907,Low
+Australia,15303,Medium
+Bahamas,382,Low
+Benin,1770,Low
+Brunei,141,Low
+Costa Rica,15841,Medium
+Cuba,2532,Low
+Egypt,92482,Medium
+Eritrea,265,Low
+Eswatini,2316,Low
+Kyrgyzstan,33296,Medium
+Laos,20,Low
+Liechtenstein,86,Low
+Morocco,20887,Medium
+Somalia,3196,Low
+Taiwan,462,Low
+Belize,48,Low
+Burundi,378,Low
+Chad,922,Low
+Dominican Republic,64156,Medium
+Finland,7398,Low
+Greece,4227,Low
+Grenada,23,Low
+Haiti,7340,Low
+Luxembourg,6321,Low
+Malawi,3664,Low
+Maldives,3369,Low
+Mongolia,289,Low
+Montenegro,2893,Low
+Nepal,18752,Medium
+Norway,9132,Low
+Oman,77058,Medium
+Paraguay,4548,Low
+Saudi Arabia,268934,High
+Slovakia,2181,Low
+Switzerland,34477,Medium
+United States,4290259,Critical
+Uruguay,1202,Low
+Vietnam,431,Low
+Algeria,27973,Medium
+Armenia,37390,Medium
+Azerbaijan,30446,Medium
+Colombia,257101,High
+Congo (Brazzaville),3200,Low
+Cyprus,1060,Low
+Djibouti,5059,Low
+Ecuador,81161,Medium
+Estonia,2034,Low
+France,220352,High
+Guyana,389,Low
+Honduras,39741,Medium
+India,1480073,Critical
+Iraq,112585,High
+Kazakhstan,84648,Medium
+Kosovo,7413,Low
+Madagascar,9690,Low
+Mauritius,344,Low
+Nicaragua,3439,Low
+Peru,389717,High
+Qatar,109597,High
+Romania,45902,Medium
+Saint Lucia,24,Low
+Singapore,50838,Medium
+Slovenia,2087,Low
+Tajikistan,7235,Low
+Tanzania,509,Low
+Togo,874,Low
+Yemen,1691,Low
+Barbados,110,Low
+Botswana,739,Low
+Burkina Faso,1100,Low
+Gabon,7189,Low
+Ghana,33624,Medium
+Greenland,14,Low
+Guinea,7055,Low
+Guinea-Bissau,1954,Low
+Hungary,4448,Low
+Latvia,1219,Low
+Libya,2827,Low
+Mexico,395489,High
+Monaco,116,Low
+New Zealand,1557,Low
+Papua New Guinea,62,Low
+Portugal,50299,Medium
+Senegal,9764,Low
+South Korea,14203,Medium
+South Sudan,2305,Low
+Spain,272421,High
+Syria,674,Low
+Turkey,227019,High
+Albania,4880,Low
+Bahrain,39482,Medium
+Belarus,67251,Medium
+Bolivia,71181,Medium
+Cabo Verde,2328,Low
+Central African Republic,4599,Low
+Congo (Kinshasa),8844,Low
+Cote d'Ivoire,15655,Medium
+Guatemala,45309,Medium
+Holy See,12,Low
+Iceland,1854,Low
+Italy,246286,High
+Jamaica,853,Low
+Liberia,1167,Low
+Moldova,23154,Medium
+Mozambique,1701,Low
+Russia,816680,High
+Saint Kitts and Nevis,17,Low
+Seychelles,114,Low
+Sudan,11424,Medium
+Trinidad and Tobago,148,Low
+Uganda,1128,Low
+Uzbekistan,21209,Medium
+West Bank and Gaza,10621,Medium
+Western Sahara,10,Low
+Afghanistan,36263,Medium
+Angola,950,Low
+Austria,20558,Medium
+Bangladesh,226225,High
+Belgium,66428,Medium
+Comoros,354,Low
+Georgia,1137,Low
+Israel,63985,Medium
+Kenya,17975,Medium
+Lebanon,3882,Low
+Lesotho,505,Low
+Lithuania,2019,Low
+Mali,2513,Low
+Malta,701,Low
+San Marino,699,Low
+Serbia,24141,Medium
+Sierra Leone,1783,Low
+Sri Lanka,2805,Low
+Timor-Leste,24,Low
+Tunisia,1455,Low
+United Arab Emirates,59177,Medium
